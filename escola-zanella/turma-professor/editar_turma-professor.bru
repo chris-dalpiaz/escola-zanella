@@ -1,0 +1,26 @@
+meta {
+  name: editar_turma-professor
+  type: http
+  seq: 4
+}
+
+put {
+  url: http://localhost:8080/turmas/3/professores/1
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "turma": {
+      "id": 2
+    },
+    "professor": {
+      "id": 1
+    }
+  }
+}
+
+settings {
+  encodeUrl: true
+}

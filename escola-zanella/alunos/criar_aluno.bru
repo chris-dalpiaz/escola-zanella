@@ -1,0 +1,25 @@
+meta {
+  name: criar_aluno
+  type: http
+  seq: 3
+}
+
+post {
+  url: http://localhost:8080/alunos
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "nome":"João",
+    "turma":
+    {
+      "id": 3
+    }
+  }
+}
+
+settings {
+  encodeUrl: true
+}

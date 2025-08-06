@@ -1,0 +1,15 @@
+meta {
+  name: buscar_turma-professor
+  type: http
+  seq: 1
+}
+
+get {
+  url: http://localhost:8080/turmas/3/professores
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}

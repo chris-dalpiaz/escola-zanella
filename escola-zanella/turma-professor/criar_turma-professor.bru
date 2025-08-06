@@ -1,0 +1,27 @@
+meta {
+  name: criar_turma-professor
+  type: http
+  seq: 3
+}
+
+post {
+  url: http://localhost:8080/turmas/3/professores
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "turma": {
+      "id": 3
+    },
+    "professor": {
+      "id": 1
+    }
+  }
+  
+}
+
+settings {
+  encodeUrl: true
+}

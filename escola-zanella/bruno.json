@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "escola-zanella",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}
